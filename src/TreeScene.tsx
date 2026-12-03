@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef } from 'react'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { Sparkles } from '@react-three/drei'
-import { Bloom, EffectComposer, FXAA, ToneMapping } from '@react-three/postprocessing'
+import { Bloom, EffectComposer, ToneMapping } from '@react-three/postprocessing'
 import { ToneMappingMode } from 'postprocessing'
 import * as T from 'three'
 import { RGBELoader } from 'three/examples/jsm/loaders/RGBELoader.js'
@@ -202,7 +202,6 @@ function Scene(props:Props) {
     <EffectComposer multisampling={0} enableNormalPass={false}>
       <Bloom luminanceThreshold={.8} intensity={1.2} luminanceSmoothing={.16} mipmapBlur radius={.53}/>
       <ToneMapping mode={ToneMappingMode.ACES_FILMIC}/>
-      <FXAA/>
     </EffectComposer>
   </>
 }
