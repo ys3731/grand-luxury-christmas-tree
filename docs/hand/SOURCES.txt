@@ -1,0 +1,10 @@
+MediaPipe Tasks Vision for Web, Google / The MediaPipe Authors
+Version 0.10.22-rc.20250304. Apache License 2.0; see LICENSE.txt.
+https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.22-rc.20250304
+The JavaScript and SIMD / non-SIMD WebAssembly files are from the unmodified npm tarball.
+Tarball SHA-256 22394f64b4ad92d1e97a586ea08002d73735a390b726af40beac9bb3b0cc6563
+
+MediaPipe Hand Landmarker (Full), FP16, version 1. Apache License 2.0.
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+https://huggingface.co/litert-community/MediaPipe-HandLandmarker-Full
+Model SHA-256 fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1
